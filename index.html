@@ -168,13 +168,13 @@
           <p>Phone: <a href="tel:+18448754544">(844) 875-4544</a><br>Email: <a href="mailto:Sentinelzero.cybersecurity@gmail.com">Sentinelzero.cybersecurity@gmail.com</a></p>
         </div>
 
-        <form class="contact-card" onsubmit="event.preventDefault(); showNotice();">
-          <label>Name<input type="text" placeholder="Your name" /></label>
-          <label>Email<input type="email" placeholder="you@example.com" /></label>
-          <label>Company<input type="text" placeholder="Company name" /></label>
-          <label>Message<textarea rows="5" placeholder="Tell us what type of review or support you need."></textarea></label>
-          <button type="submit" class="btn btn-primary btn-block">Send Request</button>
-          <p class="form-note">Primary phone: <a href="tel:+18448754544">(844) 875-4544</a></p>
+        <form class="contact-card" onsubmit="prepareEmail(event);">
+          <label>Name<input id="requestName" type="text" placeholder="Your name" required /></label>
+          <label>Email<input id="requestEmail" type="email" placeholder="you@example.com" required /></label>
+          <label>Company<input id="requestCompany" type="text" placeholder="Company name" /></label>
+          <label>Message<textarea id="requestMessage" rows="5" placeholder="Tell us what type of review or support you need." required></textarea></label>
+          <button type="submit" class="btn btn-primary btn-block">Prepare Email Request</button>
+          <p class="form-note">Your email app opens with a draft. The request is not sent until you press Send.</p>\n      <p class="form-note">Primary phone: <a href="tel:+18448754544">(844) 875-4544</a></p>
         </form>
       </div>
     </section>
